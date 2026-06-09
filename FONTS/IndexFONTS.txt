@@ -1,0 +1,46 @@
+# ASKORA – Index Directori FONTS
+---
+
+Aquest directori es el directori arrel del projecte en si al Git. Aixo inclou:
+
+
+	- GradlePOC-1.0-SNAPSHOT - Directori de la plantilla atorgada pel professorat
+
+
+	- graddle/wrapper - Directori de la plantilla atorgada pel professorat
+
+
+	- assets - Directori amb les imatges necessaries per carregar la GUI (Interficie Grafica d'Usuari)
+
+
+	- src - Directori on esta tot el codi del projecte, conte:
+
+		- main/java/edu/upc/prop/askora: Directori amb el codi de totes les classes del model de l'arquitectura de en 3 capes associades a les
+ funcionalitats principals de l’aplicacio.
+
+		- test/java/edu/upc/prop/askora: Directori amb el codi dels tests unitaris (CORRESPONENTS A L'ENTREGA 1)
+
+		-------------------------------------------------------------------------------------------------------
+		Nota: L'executable que permet provar les funcionalitats principals implementades es el fitxer Main.java,
+		executant aquest Main es pot provar tota l'aplicacio. Es pot fer tambe executant el run del gradle, fem:
+
+		./gradlew run
+		-------------------------------------------------------------------------------------------------------
+
+		-------------------------------------------------------------------------------------------------------
+		Nota: Recomanem igualment si es vol executar tot el programa, des de el jar mateix, amb les seguents comandes:
+
+		./gradlew jar
+		java -jar build/libs/askora-1.1.jar
+		-------------------------------------------------------------------------------------------------------
+
+
+	- build.gradle - La configuracio de compilacio del gradle
+
+	- Altres fitxers del Gradle - Configuracions i settings
+
+
+
+Nota: Es recomana utilizar IntelliJ, doncs ha sigut la IDE "majoritaria" del projecte
+
+

@@ -1,0 +1,51 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'edu.upc.prop.askora'
+version = '1.1'
+
+ext {
+    javaMainClass = 'edu.upc.prop.askora.Main'
+}
+
+
+application {
+    //mainClassName = javaMainClass está "deprecated", utilitzem mainClass perquè no surtin Warnings
+    mainClass = javaMainClass
+}
+
+jar {
+    manifest {
+        attributes 'Main-Class': javaMainClass
+    }
+}
+
+// Apply a specific Java toolchain to ease working on different environments.
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // this is just an example of importing an external library, you do not need to use it in your project
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.hamcrest:hamcrest-core:1.3'
+    testImplementation 'org.mockito:mockito-core:4.9.0'
+}
+
+test {
+    useJUnit()      // runner JUnit 4
+    jvmArgs '-ea'   // habilita 'assert' del llenguatge Java
+}
+
+run {
+    standardInput = System.in //indicar al task run que utilitzi la mateixa entrada estàndard que la consola
+}

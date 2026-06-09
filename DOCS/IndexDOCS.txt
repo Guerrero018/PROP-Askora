@@ -1,0 +1,38 @@
+# ASKORA – Index Directori DOCS
+---
+
+Aquest directori conte el fitxer principal de documentacio del projecte que unifica tota la descripcio i documentacio demanada, aixo inclou:
+
+	- Documentacio Askora Entrega 3: Document principal de de documentacio del projecte que inclou:
+		- Relacio de les clases implementades per cada membre de l'equip
+		- Documentacio complementaria del codi en escrit del javadoc (veure Instruccions Javadoc per veure el Javadoc)
+		- Documentacio de Jocs de Prova
+		- Analisi del Clustering i proves d'estres
+
+	- Manual d'Usuari/ Guia d'Inici 
+
+	- responses.json (analisi general): Fitxer de respotes utilizat per l'apartat '4. Analisi del Clustering i proves d'estres'
+	
+	- dataset_proves_estres.json: Fitxer de respostes utilitzat per l'apartat '5. Analisi de casos limit i proves d’estres'
+
+
+
+- Aquesta documentacio correspon a l'actual estat vigent del sistema, altres explicacions/justificacions es poden trovar a les documentacions
+de les altres entregues.
+
+
+
+
+--------------------
+INSTRUCCIONS JAVADOC:
+--------------------
+Tambe es pot consultar la documentacio en javadoc del codi, per tal de fer aixo, s'han d'executar les seguents comandes
+des del directori on esta el fitxer del Gradle:
+
+	./gradlew javadoc
+
+Nota: És posible que a la terminal surtin certs warnings del javadoc, degut a la no documentació de certes clases o per altres motius.
+
+   -> A continuacio es creara el directori build. Dins d'aquest directori busquem el directori docs, build/docs/javadoc/, i busquem
+      el fitxer index.html (la ruta seria build/docs/javadoc/index.html). Finalment seleccionem index.html per obrir-lo en el navegador
+      de la nostra eleccio.

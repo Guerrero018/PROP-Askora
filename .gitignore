@@ -1,0 +1,18 @@
+# Gradle / Java
+.gradle/
+build/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Dades locals de l'aplicació (generades en executar)
+data/
+
+# Sistema operatiu
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,49 @@
+===============================================================================================
+                                     Jocs de prova ASKORA
+===============================================================================================
+
+Aquests jocs de prova s'utilitzen per provar les funcionalitats principals del programa ASKORA.
+En aquesta entrega com es fa a traves de la Interficie Grafica, es tracta de executar el jar i provar les seves
+diverses funcionalitats i captura d'errors. Aquest directori inclou el jar del projecte llest per executar (askora-1.1.jar),
+nomes caldria executar-lo i anar provant.
+
+- Per executar (si estem al directori EXE) nomes caldria:
+	
+	java -jar askora-1.1.jar
+
+----------------
+NOTA: En el possible cas que les imatges de la aplicacio no carreguin, es pot executar el programa des del directori arrel amb:
+----------------
+
+	-------------------------------------------------------------------------------------------------------
+	Nota: L'executable que permet provar les funcionalitats principals implementades es el fitxer Main.java,
+	executant aquest Main es pot provar tota l'aplicacio. Es pot fer tambe executant el run del gradle, fem:
+
+	./gradlew run
+	-------------------------------------------------------------------------------------------------------
+
+	-------------------------------------------------------------------------------------------------------
+	Nota: Recomanem igualment si es vol executar tot el programa, des de el jar mateix, amb les seguents comandes:
+
+	./gradlew jar
+	java -jar build/libs/askora-1.1.jar
+	-------------------------------------------------------------------------------------------------------
+
+
+- Per tal de comprovar que tot el programa funciona, es recomana tenir la documentacio principal de la 3a Entrega del directori
+DOCS. A l'apartat d'aquest mateix document '3. Jocs de prova - Interfície gràfica (Swing)', podem trobar on estan tots els jocs
+de prova documentats, on surt tot detallat: objecte de la prova, fitxers necessaris, valors estudiats i efectes estudiats amb els
+procediments de la prova i evidencies.
+
+
+
+
+ALTERNATIVES PER EXECUTAR (les mateixes que hem ofert pel directori FONTS, des del directori arrel):
+	-------------------------------------------------------------------------------------------------------
+	Nota: Recomanem igualmente si es vol executar tot el programa, des de el jar mateix, amb les seguents comandes:
+
+	./gradlew jar
+	java -jar build/libs/askora-1.1.jar
+	-------------------------------------------------------------------------------------------------------
+
+

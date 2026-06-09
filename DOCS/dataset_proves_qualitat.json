@@ -1,0 +1,2451 @@
+[
+  {
+    "user": "dreta_000",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP"
+      ],
+      1,
+      "La pressio fiscal ha de baixar. Defenso més control de fronteres. Treballador industrial"
+    ]
+  },
+  {
+    "user": "dreta_001",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "Vox"
+      ],
+      2,
+      "La seguretat als barris ha empitjorat. M'inclino per reformes econòmiques clares. Estudiant d'economia"
+    ]
+  },
+  {
+    "user": "dreta_002",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP",
+        "Vox"
+      ],
+      1,
+      "Em preocupa la immigracio irregular. Veig l'energia nuclear com a necessaria. Funcionari però liberal"
+    ]
+  },
+  {
+    "user": "dreta_003",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "La unitat d'Espanya es prioritaria. M'agradaria menys subvencions i mes competitivitat. Perfil dreta urbana"
+    ]
+  },
+  {
+    "user": "dreta_004",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "Vox",
+        "PP"
+      ],
+      1,
+      "Vull un mercat laboral flexible. Reclamo autoritat a les aules i respecte. Autonom emprenedor"
+    ]
+  },
+  {
+    "user": "dreta_005",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "Les empreses necessiten estabilitat. Prioritzo estabilitat pressupostaria. Treballador sector privat"
+    ]
+  },
+  {
+    "user": "dreta_006",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP"
+      ],
+      1,
+      "Massa despesa publica sense control. Vull menys regulacio i mes llibertat economica. Jubilat amb pensio mitjana"
+    ]
+  },
+  {
+    "user": "dreta_007",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "Vox"
+      ],
+      2,
+      "El camp esta abandonat. Prefereixo propostes liberals amb ordre. Classe mitjana conservadora"
+    ]
+  },
+  {
+    "user": "dreta_008",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP",
+        "Vox"
+      ],
+      1,
+      "Cal reduir burocracia i impostos. Busco fermesa contra l'independentisme. Autonom del comerç"
+    ]
+  },
+  {
+    "user": "dreta_009",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "Cal reforcar l'exercit i la policia. Voldria incentius a l'emprenedoria. Empleat logistic"
+    ]
+  },
+  {
+    "user": "dreta_010",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "Vox",
+        "PP"
+      ],
+      1,
+      "La pressio fiscal ha de baixar. Defenso més control de fronteres. Treballador industrial"
+    ]
+  },
+  {
+    "user": "dreta_011",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "La seguretat als barris ha empitjorat. M'inclino per reformes econòmiques clares. Estudiant d'economia"
+    ]
+  },
+  {
+    "user": "dreta_012",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP"
+      ],
+      1,
+      "Em preocupa la immigracio irregular. Veig l'energia nuclear com a necessaria. Funcionari però liberal"
+    ]
+  },
+  {
+    "user": "dreta_013",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "Vox"
+      ],
+      2,
+      "La unitat d'Espanya es prioritaria. M'agradaria menys subvencions i mes competitivitat. Perfil dreta urbana"
+    ]
+  },
+  {
+    "user": "dreta_014",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP",
+        "Vox"
+      ],
+      1,
+      "Vull un mercat laboral flexible. Reclamo autoritat a les aules i respecte. Autonom emprenedor"
+    ]
+  },
+  {
+    "user": "dreta_015",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "Les empreses necessiten estabilitat. Prioritzo estabilitat pressupostaria. Treballador sector privat"
+    ]
+  },
+  {
+    "user": "dreta_016",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "Vox",
+        "PP"
+      ],
+      1,
+      "Massa despesa publica sense control. Vull menys regulacio i mes llibertat economica. Jubilat amb pensio mitjana"
+    ]
+  },
+  {
+    "user": "dreta_017",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "El camp esta abandonat. Prefereixo propostes liberals amb ordre. Classe mitjana conservadora"
+    ]
+  },
+  {
+    "user": "dreta_018",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP"
+      ],
+      1,
+      "Cal reduir burocracia i impostos. Busco fermesa contra l'independentisme. Autonom del comerç"
+    ]
+  },
+  {
+    "user": "dreta_019",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "Vox"
+      ],
+      2,
+      "Cal reforcar l'exercit i la policia. Voldria incentius a l'emprenedoria. Empleat logistic"
+    ]
+  },
+  {
+    "user": "dreta_020",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP",
+        "Vox"
+      ],
+      1,
+      "La pressio fiscal ha de baixar. Defenso més control de fronteres. Treballador industrial"
+    ]
+  },
+  {
+    "user": "dreta_021",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "La seguretat als barris ha empitjorat. M'inclino per reformes econòmiques clares. Estudiant d'economia"
+    ]
+  },
+  {
+    "user": "dreta_022",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "Vox",
+        "PP"
+      ],
+      1,
+      "Em preocupa la immigracio irregular. Veig l'energia nuclear com a necessaria. Funcionari però liberal"
+    ]
+  },
+  {
+    "user": "dreta_023",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "La unitat d'Espanya es prioritaria. M'agradaria menys subvencions i mes competitivitat. Perfil dreta urbana"
+    ]
+  },
+  {
+    "user": "dreta_024",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP"
+      ],
+      1,
+      "Vull un mercat laboral flexible. Reclamo autoritat a les aules i respecte. Autonom emprenedor"
+    ]
+  },
+  {
+    "user": "dreta_025",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "Vox"
+      ],
+      2,
+      "Les empreses necessiten estabilitat. Prioritzo estabilitat pressupostaria. Treballador sector privat"
+    ]
+  },
+  {
+    "user": "dreta_026",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP",
+        "Vox"
+      ],
+      1,
+      "Massa despesa publica sense control. Vull menys regulacio i mes llibertat economica. Jubilat amb pensio mitjana"
+    ]
+  },
+  {
+    "user": "dreta_027",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "El camp esta abandonat. Prefereixo propostes liberals amb ordre. Classe mitjana conservadora"
+    ]
+  },
+  {
+    "user": "dreta_028",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "Vox",
+        "PP"
+      ],
+      1,
+      "Cal reduir burocracia i impostos. Busco fermesa contra l'independentisme. Autonom del comerç"
+    ]
+  },
+  {
+    "user": "dreta_029",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "Cal reforcar l'exercit i la policia. Voldria incentius a l'emprenedoria. Empleat logistic"
+    ]
+  },
+  {
+    "user": "dreta_030",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP"
+      ],
+      1,
+      "La pressio fiscal ha de baixar. Defenso més control de fronteres. Treballador industrial"
+    ]
+  },
+  {
+    "user": "dreta_031",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "Vox"
+      ],
+      2,
+      "La seguretat als barris ha empitjorat. M'inclino per reformes econòmiques clares. Estudiant d'economia"
+    ]
+  },
+  {
+    "user": "dreta_032",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP",
+        "Vox"
+      ],
+      1,
+      "Em preocupa la immigracio irregular. Veig l'energia nuclear com a necessaria. Funcionari però liberal"
+    ]
+  },
+  {
+    "user": "dreta_033",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "La unitat d'Espanya es prioritaria. M'agradaria menys subvencions i mes competitivitat. Perfil dreta urbana"
+    ]
+  },
+  {
+    "user": "dreta_034",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "Vox",
+        "PP"
+      ],
+      1,
+      "Vull un mercat laboral flexible. Reclamo autoritat a les aules i respecte. Autonom emprenedor"
+    ]
+  },
+  {
+    "user": "dreta_035",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "Les empreses necessiten estabilitat. Prioritzo estabilitat pressupostaria. Treballador sector privat"
+    ]
+  },
+  {
+    "user": "dreta_036",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP"
+      ],
+      1,
+      "Massa despesa publica sense control. Vull menys regulacio i mes llibertat economica. Jubilat amb pensio mitjana"
+    ]
+  },
+  {
+    "user": "dreta_037",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "Vox"
+      ],
+      2,
+      "El camp esta abandonat. Prefereixo propostes liberals amb ordre. Classe mitjana conservadora"
+    ]
+  },
+  {
+    "user": "dreta_038",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP",
+        "Vox"
+      ],
+      1,
+      "Cal reduir burocracia i impostos. Busco fermesa contra l'independentisme. Autonom del comerç"
+    ]
+  },
+  {
+    "user": "dreta_039",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "Cal reforcar l'exercit i la policia. Voldria incentius a l'emprenedoria. Empleat logistic"
+    ]
+  },
+  {
+    "user": "dreta_040",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "Vox",
+        "PP"
+      ],
+      1,
+      "La pressio fiscal ha de baixar. Defenso més control de fronteres. Treballador industrial"
+    ]
+  },
+  {
+    "user": "dreta_041",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "La seguretat als barris ha empitjorat. M'inclino per reformes econòmiques clares. Estudiant d'economia"
+    ]
+  },
+  {
+    "user": "dreta_042",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP"
+      ],
+      1,
+      "Em preocupa la immigracio irregular. Veig l'energia nuclear com a necessaria. Funcionari però liberal"
+    ]
+  },
+  {
+    "user": "dreta_043",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "Vox"
+      ],
+      2,
+      "La unitat d'Espanya es prioritaria. M'agradaria menys subvencions i mes competitivitat. Perfil dreta urbana"
+    ]
+  },
+  {
+    "user": "dreta_044",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP",
+        "Vox"
+      ],
+      1,
+      "Vull un mercat laboral flexible. Reclamo autoritat a les aules i respecte. Autonom emprenedor"
+    ]
+  },
+  {
+    "user": "dreta_045",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "Les empreses necessiten estabilitat. Prioritzo estabilitat pressupostaria. Treballador sector privat"
+    ]
+  },
+  {
+    "user": "dreta_046",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "Vox",
+        "PP"
+      ],
+      1,
+      "Massa despesa publica sense control. Vull menys regulacio i mes llibertat economica. Jubilat amb pensio mitjana"
+    ]
+  },
+  {
+    "user": "dreta_047",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "El camp esta abandonat. Prefereixo propostes liberals amb ordre. Classe mitjana conservadora"
+    ]
+  },
+  {
+    "user": "dreta_048",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP"
+      ],
+      1,
+      "Cal reduir burocracia i impostos. Busco fermesa contra l'independentisme. Autonom del comerç"
+    ]
+  },
+  {
+    "user": "dreta_049",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "Vox"
+      ],
+      2,
+      "Cal reforcar l'exercit i la policia. Voldria incentius a l'emprenedoria. Empleat logistic"
+    ]
+  },
+  {
+    "user": "dreta_050",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP",
+        "Vox"
+      ],
+      1,
+      "La pressio fiscal ha de baixar. Defenso més control de fronteres. Treballador industrial"
+    ]
+  },
+  {
+    "user": "dreta_051",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "La seguretat als barris ha empitjorat. M'inclino per reformes econòmiques clares. Estudiant d'economia"
+    ]
+  },
+  {
+    "user": "dreta_052",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "Vox",
+        "PP"
+      ],
+      1,
+      "Em preocupa la immigracio irregular. Veig l'energia nuclear com a necessaria. Funcionari però liberal"
+    ]
+  },
+  {
+    "user": "dreta_053",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "PP"
+      ],
+      2,
+      "La unitat d'Espanya es prioritaria. M'agradaria menys subvencions i mes competitivitat. Perfil dreta urbana"
+    ]
+  },
+  {
+    "user": "dreta_054",
+    "valoracio": 0,
+    "answers": [
+      "PP",
+      [
+        "PP"
+      ],
+      1,
+      "Vull un mercat laboral flexible. Reclamo autoritat a les aules i respecte. Autonom emprenedor"
+    ]
+  },
+  {
+    "user": "dreta_055",
+    "valoracio": 0,
+    "answers": [
+      "Vox",
+      [
+        "Vox"
+      ],
+      2,
+      "Les empreses necessiten estabilitat. Prioritzo estabilitat pressupostaria. Treballador sector privat"
+    ]
+  },
+  {
+    "user": "esquerra_056",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE"
+      ],
+      4,
+      "La vivenda es massa cara. Crec en regulacio del lloguer. Activista veinal"
+    ]
+  },
+  {
+    "user": "esquerra_057",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "Sumar"
+      ],
+      5,
+      "Cal reforcar la sanitat publica. Recolzo impostos verds. Enginyera amb sensibilitat ecologista"
+    ]
+  },
+  {
+    "user": "esquerra_058",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE",
+        "Sumar"
+      ],
+      3,
+      "Vull mes inversio en educacio. M'agrada la negociacio amb sindicats. Autonom de sector creatiu"
+    ]
+  },
+  {
+    "user": "esquerra_059",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "ERC"
+      ],
+      4,
+      "Les desigualtats salarials creixen. Veig necessari reforcar beques. Perfil esquerra metropolitana"
+    ]
+  },
+  {
+    "user": "esquerra_060",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "Sumar",
+        "PSOE"
+      ],
+      5,
+      "El canvi climatic requereix accio. Defenso el feminisme i els drets LGTBI. Treballadora social"
+    ]
+  },
+  {
+    "user": "esquerra_061",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "Sumar",
+        "ERC"
+      ],
+      3,
+      "El salari minim ha de pujar. Vull transport public barat. Professor interi"
+    ]
+  },
+  {
+    "user": "esquerra_062",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE"
+      ],
+      4,
+      "Cal protegir els serveis socials. Considero clau invertir en R+D publica. Estudiant universitaria"
+    ]
+  },
+  {
+    "user": "esquerra_063",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "Sumar"
+      ],
+      5,
+      "Em preocupa la precarietat juvenil. Aposto per acords progressistes. Personal sanitari"
+    ]
+  },
+  {
+    "user": "esquerra_064",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE",
+        "Sumar"
+      ],
+      3,
+      "Necessitem fiscalitat progressiva. Prefereixo govern de coalicio d'esquerres. Investigador predoctoral"
+    ]
+  },
+  {
+    "user": "esquerra_065",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "ERC"
+      ],
+      4,
+      "Vull mes drets laborals i conciliacio. Em convenç ampliar l'estat del benestar. Treballadora cultural"
+    ]
+  },
+  {
+    "user": "esquerra_066",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "Sumar",
+        "PSOE"
+      ],
+      5,
+      "La vivenda es massa cara. Crec en regulacio del lloguer. Activista veinal"
+    ]
+  },
+  {
+    "user": "esquerra_067",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "Sumar",
+        "ERC"
+      ],
+      3,
+      "Cal reforcar la sanitat publica. Recolzo impostos verds. Enginyera amb sensibilitat ecologista"
+    ]
+  },
+  {
+    "user": "esquerra_068",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE"
+      ],
+      4,
+      "Vull mes inversio en educacio. M'agrada la negociacio amb sindicats. Autonom de sector creatiu"
+    ]
+  },
+  {
+    "user": "esquerra_069",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "Sumar"
+      ],
+      5,
+      "Les desigualtats salarials creixen. Veig necessari reforcar beques. Perfil esquerra metropolitana"
+    ]
+  },
+  {
+    "user": "esquerra_070",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE",
+        "Sumar"
+      ],
+      3,
+      "El canvi climatic requereix accio. Defenso el feminisme i els drets LGTBI. Treballadora social"
+    ]
+  },
+  {
+    "user": "esquerra_071",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "ERC"
+      ],
+      4,
+      "El salari minim ha de pujar. Vull transport public barat. Professor interi"
+    ]
+  },
+  {
+    "user": "esquerra_072",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "Sumar",
+        "PSOE"
+      ],
+      5,
+      "Cal protegir els serveis socials. Considero clau invertir en R+D publica. Estudiant universitaria"
+    ]
+  },
+  {
+    "user": "esquerra_073",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "Sumar",
+        "ERC"
+      ],
+      3,
+      "Em preocupa la precarietat juvenil. Aposto per acords progressistes. Personal sanitari"
+    ]
+  },
+  {
+    "user": "esquerra_074",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE"
+      ],
+      4,
+      "Necessitem fiscalitat progressiva. Prefereixo govern de coalicio d'esquerres. Investigador predoctoral"
+    ]
+  },
+  {
+    "user": "esquerra_075",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "Sumar"
+      ],
+      5,
+      "Vull mes drets laborals i conciliacio. Em convenç ampliar l'estat del benestar. Treballadora cultural"
+    ]
+  },
+  {
+    "user": "esquerra_076",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE",
+        "Sumar"
+      ],
+      3,
+      "La vivenda es massa cara. Crec en regulacio del lloguer. Activista veinal"
+    ]
+  },
+  {
+    "user": "esquerra_077",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "ERC"
+      ],
+      4,
+      "Cal reforcar la sanitat publica. Recolzo impostos verds. Enginyera amb sensibilitat ecologista"
+    ]
+  },
+  {
+    "user": "esquerra_078",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "Sumar",
+        "PSOE"
+      ],
+      5,
+      "Vull mes inversio en educacio. M'agrada la negociacio amb sindicats. Autonom de sector creatiu"
+    ]
+  },
+  {
+    "user": "esquerra_079",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "Sumar",
+        "ERC"
+      ],
+      3,
+      "Les desigualtats salarials creixen. Veig necessari reforcar beques. Perfil esquerra metropolitana"
+    ]
+  },
+  {
+    "user": "esquerra_080",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE"
+      ],
+      4,
+      "El canvi climatic requereix accio. Defenso el feminisme i els drets LGTBI. Treballadora social"
+    ]
+  },
+  {
+    "user": "esquerra_081",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "Sumar"
+      ],
+      5,
+      "El salari minim ha de pujar. Vull transport public barat. Professor interi"
+    ]
+  },
+  {
+    "user": "esquerra_082",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE",
+        "Sumar"
+      ],
+      3,
+      "Cal protegir els serveis socials. Considero clau invertir en R+D publica. Estudiant universitaria"
+    ]
+  },
+  {
+    "user": "esquerra_083",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "ERC"
+      ],
+      4,
+      "Em preocupa la precarietat juvenil. Aposto per acords progressistes. Personal sanitari"
+    ]
+  },
+  {
+    "user": "esquerra_084",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "Sumar",
+        "PSOE"
+      ],
+      5,
+      "Necessitem fiscalitat progressiva. Prefereixo govern de coalicio d'esquerres. Investigador predoctoral"
+    ]
+  },
+  {
+    "user": "esquerra_085",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "Sumar",
+        "ERC"
+      ],
+      3,
+      "Vull mes drets laborals i conciliacio. Em convenç ampliar l'estat del benestar. Treballadora cultural"
+    ]
+  },
+  {
+    "user": "esquerra_086",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE"
+      ],
+      4,
+      "La vivenda es massa cara. Crec en regulacio del lloguer. Activista veinal"
+    ]
+  },
+  {
+    "user": "esquerra_087",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "Sumar"
+      ],
+      5,
+      "Cal reforcar la sanitat publica. Recolzo impostos verds. Enginyera amb sensibilitat ecologista"
+    ]
+  },
+  {
+    "user": "esquerra_088",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE",
+        "Sumar"
+      ],
+      3,
+      "Vull mes inversio en educacio. M'agrada la negociacio amb sindicats. Autonom de sector creatiu"
+    ]
+  },
+  {
+    "user": "esquerra_089",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "ERC"
+      ],
+      4,
+      "Les desigualtats salarials creixen. Veig necessari reforcar beques. Perfil esquerra metropolitana"
+    ]
+  },
+  {
+    "user": "esquerra_090",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "Sumar",
+        "PSOE"
+      ],
+      5,
+      "El canvi climatic requereix accio. Defenso el feminisme i els drets LGTBI. Treballadora social"
+    ]
+  },
+  {
+    "user": "esquerra_091",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "Sumar",
+        "ERC"
+      ],
+      3,
+      "El salari minim ha de pujar. Vull transport public barat. Professor interi"
+    ]
+  },
+  {
+    "user": "esquerra_092",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE"
+      ],
+      4,
+      "Cal protegir els serveis socials. Considero clau invertir en R+D publica. Estudiant universitaria"
+    ]
+  },
+  {
+    "user": "esquerra_093",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "Sumar"
+      ],
+      5,
+      "Em preocupa la precarietat juvenil. Aposto per acords progressistes. Personal sanitari"
+    ]
+  },
+  {
+    "user": "esquerra_094",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE",
+        "Sumar"
+      ],
+      3,
+      "Necessitem fiscalitat progressiva. Prefereixo govern de coalicio d'esquerres. Investigador predoctoral"
+    ]
+  },
+  {
+    "user": "esquerra_095",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "ERC"
+      ],
+      4,
+      "Vull mes drets laborals i conciliacio. Em convenç ampliar l'estat del benestar. Treballadora cultural"
+    ]
+  },
+  {
+    "user": "esquerra_096",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "Sumar",
+        "PSOE"
+      ],
+      5,
+      "La vivenda es massa cara. Crec en regulacio del lloguer. Activista veinal"
+    ]
+  },
+  {
+    "user": "esquerra_097",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "Sumar",
+        "ERC"
+      ],
+      3,
+      "Cal reforcar la sanitat publica. Recolzo impostos verds. Enginyera amb sensibilitat ecologista"
+    ]
+  },
+  {
+    "user": "esquerra_098",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE"
+      ],
+      4,
+      "Vull mes inversio en educacio. M'agrada la negociacio amb sindicats. Autonom de sector creatiu"
+    ]
+  },
+  {
+    "user": "esquerra_099",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "Sumar"
+      ],
+      5,
+      "Les desigualtats salarials creixen. Veig necessari reforcar beques. Perfil esquerra metropolitana"
+    ]
+  },
+  {
+    "user": "esquerra_100",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE",
+        "Sumar"
+      ],
+      3,
+      "El canvi climatic requereix accio. Defenso el feminisme i els drets LGTBI. Treballadora social"
+    ]
+  },
+  {
+    "user": "esquerra_101",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "ERC"
+      ],
+      4,
+      "El salari minim ha de pujar. Vull transport public barat. Professor interi"
+    ]
+  },
+  {
+    "user": "esquerra_102",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "Sumar",
+        "PSOE"
+      ],
+      5,
+      "Cal protegir els serveis socials. Considero clau invertir en R+D publica. Estudiant universitaria"
+    ]
+  },
+  {
+    "user": "esquerra_103",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "Sumar",
+        "ERC"
+      ],
+      3,
+      "Em preocupa la precarietat juvenil. Aposto per acords progressistes. Personal sanitari"
+    ]
+  },
+  {
+    "user": "esquerra_104",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE"
+      ],
+      4,
+      "Necessitem fiscalitat progressiva. Prefereixo govern de coalicio d'esquerres. Investigador predoctoral"
+    ]
+  },
+  {
+    "user": "esquerra_105",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "Sumar"
+      ],
+      5,
+      "Vull mes drets laborals i conciliacio. Em convenç ampliar l'estat del benestar. Treballadora cultural"
+    ]
+  },
+  {
+    "user": "esquerra_106",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE",
+        "Sumar"
+      ],
+      3,
+      "La vivenda es massa cara. Crec en regulacio del lloguer. Activista veinal"
+    ]
+  },
+  {
+    "user": "esquerra_107",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "ERC"
+      ],
+      4,
+      "Cal reforcar la sanitat publica. Recolzo impostos verds. Enginyera amb sensibilitat ecologista"
+    ]
+  },
+  {
+    "user": "esquerra_108",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "Sumar",
+        "PSOE"
+      ],
+      5,
+      "Vull mes inversio en educacio. M'agrada la negociacio amb sindicats. Autonom de sector creatiu"
+    ]
+  },
+  {
+    "user": "esquerra_109",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "PSOE",
+        "Sumar",
+        "ERC"
+      ],
+      3,
+      "Les desigualtats salarials creixen. Veig necessari reforcar beques. Perfil esquerra metropolitana"
+    ]
+  },
+  {
+    "user": "esquerra_110",
+    "valoracio": 0,
+    "answers": [
+      "PSOE",
+      [
+        "PSOE"
+      ],
+      4,
+      "El canvi climatic requereix accio. Defenso el feminisme i els drets LGTBI. Treballadora social"
+    ]
+  },
+  {
+    "user": "esquerra_111",
+    "valoracio": 0,
+    "answers": [
+      "Sumar",
+      [
+        "Sumar"
+      ],
+      5,
+      "El salari minim ha de pujar. Vull transport public barat. Professor interi"
+    ]
+  },
+  {
+    "user": "indep_112",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "Junts"
+      ],
+      1,
+      "Vull mes autogovern i finançament just. No vull majories absolutes de Madrid. Empleada publica"
+    ]
+  },
+  {
+    "user": "indep_113",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "ERC"
+      ],
+      2,
+      "La llengua catalana ha de ser prioritzada. Prioritzo empreses locals i pimes. Enginyer d'infraestructures"
+    ]
+  },
+  {
+    "user": "indep_114",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts"
+      ],
+      2,
+      "Necessitem referendum acordat. Crec en una hisenda propia. Treballadora turistica"
+    ]
+  },
+  {
+    "user": "indep_115",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "ERC"
+      ],
+      3,
+      "El sistema de finançament es injust. Veig necessari blindar la immersio. Perfil independentista moderat"
+    ]
+  },
+  {
+    "user": "indep_116",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts",
+        "PSOE"
+      ],
+      1,
+      "Cal defensar l'amnistia i el retorn dels exiliats. Defenso una Europa mes federal. Professionals TIC"
+    ]
+  },
+  {
+    "user": "indep_117",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "PSOE"
+      ],
+      2,
+      "El corredor mediterrani es clau. M'agrada el dialog federatiu. Personal sanitari catalanista"
+    ]
+  },
+  {
+    "user": "indep_118",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "Junts"
+      ],
+      2,
+      "Em preocupa la fuga de talent. Reclamo inversions reals i no promeses. Autonom cultural"
+    ]
+  },
+  {
+    "user": "indep_119",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "ERC"
+      ],
+      3,
+      "Vull poder decidir sobre infraestructures. M'identifico amb el sobiranisme pragmatic. Estudiant de filologia catalana"
+    ]
+  },
+  {
+    "user": "indep_120",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts"
+      ],
+      1,
+      "Menys recentralitzacio i mes pacte fiscal. Prefereixo pactes que respectin la llengua. Professorat de secundaria"
+    ]
+  },
+  {
+    "user": "indep_121",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "ERC"
+      ],
+      2,
+      "La cultura catalana necessita suport estable. Busco referendums i negociacio. Pagès cooperativista"
+    ]
+  },
+  {
+    "user": "indep_122",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts",
+        "PSOE"
+      ],
+      2,
+      "Vull mes autogovern i finançament just. No vull majories absolutes de Madrid. Empleada publica"
+    ]
+  },
+  {
+    "user": "indep_123",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "PSOE"
+      ],
+      3,
+      "La llengua catalana ha de ser prioritzada. Prioritzo empreses locals i pimes. Enginyer d'infraestructures"
+    ]
+  },
+  {
+    "user": "indep_124",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "Junts"
+      ],
+      1,
+      "Necessitem referendum acordat. Crec en una hisenda propia. Treballadora turistica"
+    ]
+  },
+  {
+    "user": "indep_125",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "ERC"
+      ],
+      2,
+      "El sistema de finançament es injust. Veig necessari blindar la immersio. Perfil independentista moderat"
+    ]
+  },
+  {
+    "user": "indep_126",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts"
+      ],
+      2,
+      "Cal defensar l'amnistia i el retorn dels exiliats. Defenso una Europa mes federal. Professionals TIC"
+    ]
+  },
+  {
+    "user": "indep_127",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "ERC"
+      ],
+      3,
+      "El corredor mediterrani es clau. M'agrada el dialog federatiu. Personal sanitari catalanista"
+    ]
+  },
+  {
+    "user": "indep_128",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts",
+        "PSOE"
+      ],
+      1,
+      "Em preocupa la fuga de talent. Reclamo inversions reals i no promeses. Autonom cultural"
+    ]
+  },
+  {
+    "user": "indep_129",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "PSOE"
+      ],
+      2,
+      "Vull poder decidir sobre infraestructures. M'identifico amb el sobiranisme pragmatic. Estudiant de filologia catalana"
+    ]
+  },
+  {
+    "user": "indep_130",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "Junts"
+      ],
+      2,
+      "Menys recentralitzacio i mes pacte fiscal. Prefereixo pactes que respectin la llengua. Professorat de secundaria"
+    ]
+  },
+  {
+    "user": "indep_131",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "ERC"
+      ],
+      3,
+      "La cultura catalana necessita suport estable. Busco referendums i negociacio. Pagès cooperativista"
+    ]
+  },
+  {
+    "user": "indep_132",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts"
+      ],
+      1,
+      "Vull mes autogovern i finançament just. No vull majories absolutes de Madrid. Empleada publica"
+    ]
+  },
+  {
+    "user": "indep_133",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "ERC"
+      ],
+      2,
+      "La llengua catalana ha de ser prioritzada. Prioritzo empreses locals i pimes. Enginyer d'infraestructures"
+    ]
+  },
+  {
+    "user": "indep_134",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts",
+        "PSOE"
+      ],
+      2,
+      "Necessitem referendum acordat. Crec en una hisenda propia. Treballadora turistica"
+    ]
+  },
+  {
+    "user": "indep_135",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "PSOE"
+      ],
+      3,
+      "El sistema de finançament es injust. Veig necessari blindar la immersio. Perfil independentista moderat"
+    ]
+  },
+  {
+    "user": "indep_136",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "Junts"
+      ],
+      1,
+      "Cal defensar l'amnistia i el retorn dels exiliats. Defenso una Europa mes federal. Professionals TIC"
+    ]
+  },
+  {
+    "user": "indep_137",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "ERC"
+      ],
+      2,
+      "El corredor mediterrani es clau. M'agrada el dialog federatiu. Personal sanitari catalanista"
+    ]
+  },
+  {
+    "user": "indep_138",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts"
+      ],
+      2,
+      "Em preocupa la fuga de talent. Reclamo inversions reals i no promeses. Autonom cultural"
+    ]
+  },
+  {
+    "user": "indep_139",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "ERC"
+      ],
+      3,
+      "Vull poder decidir sobre infraestructures. M'identifico amb el sobiranisme pragmatic. Estudiant de filologia catalana"
+    ]
+  },
+  {
+    "user": "indep_140",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts",
+        "PSOE"
+      ],
+      1,
+      "Menys recentralitzacio i mes pacte fiscal. Prefereixo pactes que respectin la llengua. Professorat de secundaria"
+    ]
+  },
+  {
+    "user": "indep_141",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "PSOE"
+      ],
+      2,
+      "La cultura catalana necessita suport estable. Busco referendums i negociacio. Pagès cooperativista"
+    ]
+  },
+  {
+    "user": "indep_142",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "Junts"
+      ],
+      2,
+      "Vull mes autogovern i finançament just. No vull majories absolutes de Madrid. Empleada publica"
+    ]
+  },
+  {
+    "user": "indep_143",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "ERC"
+      ],
+      3,
+      "La llengua catalana ha de ser prioritzada. Prioritzo empreses locals i pimes. Enginyer d'infraestructures"
+    ]
+  },
+  {
+    "user": "indep_144",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts"
+      ],
+      1,
+      "Necessitem referendum acordat. Crec en una hisenda propia. Treballadora turistica"
+    ]
+  },
+  {
+    "user": "indep_145",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "ERC"
+      ],
+      2,
+      "El sistema de finançament es injust. Veig necessari blindar la immersio. Perfil independentista moderat"
+    ]
+  },
+  {
+    "user": "indep_146",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts",
+        "PSOE"
+      ],
+      2,
+      "Cal defensar l'amnistia i el retorn dels exiliats. Defenso una Europa mes federal. Professionals TIC"
+    ]
+  },
+  {
+    "user": "indep_147",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "PSOE"
+      ],
+      3,
+      "El corredor mediterrani es clau. M'agrada el dialog federatiu. Personal sanitari catalanista"
+    ]
+  },
+  {
+    "user": "indep_148",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "Junts"
+      ],
+      1,
+      "Em preocupa la fuga de talent. Reclamo inversions reals i no promeses. Autonom cultural"
+    ]
+  },
+  {
+    "user": "indep_149",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "ERC"
+      ],
+      2,
+      "Vull poder decidir sobre infraestructures. M'identifico amb el sobiranisme pragmatic. Estudiant de filologia catalana"
+    ]
+  },
+  {
+    "user": "indep_150",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts"
+      ],
+      2,
+      "Menys recentralitzacio i mes pacte fiscal. Prefereixo pactes que respectin la llengua. Professorat de secundaria"
+    ]
+  },
+  {
+    "user": "indep_151",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "ERC"
+      ],
+      3,
+      "La cultura catalana necessita suport estable. Busco referendums i negociacio. Pagès cooperativista"
+    ]
+  },
+  {
+    "user": "indep_152",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts",
+        "PSOE"
+      ],
+      1,
+      "Vull mes autogovern i finançament just. No vull majories absolutes de Madrid. Empleada publica"
+    ]
+  },
+  {
+    "user": "indep_153",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "PSOE"
+      ],
+      2,
+      "La llengua catalana ha de ser prioritzada. Prioritzo empreses locals i pimes. Enginyer d'infraestructures"
+    ]
+  },
+  {
+    "user": "indep_154",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "Junts"
+      ],
+      2,
+      "Necessitem referendum acordat. Crec en una hisenda propia. Treballadora turistica"
+    ]
+  },
+  {
+    "user": "indep_155",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "ERC"
+      ],
+      3,
+      "El sistema de finançament es injust. Veig necessari blindar la immersio. Perfil independentista moderat"
+    ]
+  },
+  {
+    "user": "indep_156",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts"
+      ],
+      1,
+      "Cal defensar l'amnistia i el retorn dels exiliats. Defenso una Europa mes federal. Professionals TIC"
+    ]
+  },
+  {
+    "user": "indep_157",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "ERC"
+      ],
+      2,
+      "El corredor mediterrani es clau. M'agrada el dialog federatiu. Personal sanitari catalanista"
+    ]
+  },
+  {
+    "user": "indep_158",
+    "valoracio": 0,
+    "answers": [
+      "Junts",
+      [
+        "ERC",
+        "Junts",
+        "PSOE"
+      ],
+      2,
+      "Em preocupa la fuga de talent. Reclamo inversions reals i no promeses. Autonom cultural"
+    ]
+  },
+  {
+    "user": "indep_159",
+    "valoracio": 0,
+    "answers": [
+      "ERC",
+      [
+        "Junts",
+        "PSOE"
+      ],
+      3,
+      "Vull poder decidir sobre infraestructures. M'identifico amb el sobiranisme pragmatic. Estudiant de filologia catalana"
+    ]
+  },
+  {
+    "user": "absent_160",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Cap partit m'acaba de convèncer. Busco propostes concretes, no eslògans. Perfil tecnologic despolititzat"
+    ]
+  },
+  {
+    "user": "absent_161",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "Estic cansat de la polaritzacio. No m'agrada el soroll mediatic. Persones cuidadores sense temps"
+    ]
+  },
+  {
+    "user": "absent_162",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Tinc desconfiança en la classe politica. Em faria votar un pacte per la vivenda. Treballador d'hostaleria"
+    ]
+  },
+  {
+    "user": "absent_163",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PSOE"
+      ],
+      3,
+      "Voto en blanc per protestar. Només participo si hi ha compromisos verificables. Abstencionista habitual"
+    ]
+  },
+  {
+    "user": "absent_164",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PP"
+      ],
+      2,
+      "Les promeses no s'acompleixen. Prefereixo abstenció activa. Votant en blanc"
+    ]
+  },
+  {
+    "user": "absent_165",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "No veig propostes clares per al meu sector. No em sento representat. Elector desmobilitzat"
+    ]
+  },
+  {
+    "user": "absent_166",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Em preocupa l'atur però no crec en cap proposta. M'agradaria un candidat independent. Jove desencantat"
+    ]
+  },
+  {
+    "user": "absent_167",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "No m'interessa la politica partidista. Si veiés honestedat votaria. Classe treballadora fatigada"
+    ]
+  },
+  {
+    "user": "absent_168",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Crec que falta transparencia. Potser votaria si hi hagués llistes obertes. Autonom saturat de burocracia"
+    ]
+  },
+  {
+    "user": "absent_169",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PSOE"
+      ],
+      3,
+      "Prefereixo participar en moviments locals, no votar. Vull primaries reals i menys aparell. Treballador temporal"
+    ]
+  },
+  {
+    "user": "absent_170",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PP"
+      ],
+      2,
+      "Cap partit m'acaba de convèncer. Busco propostes concretes, no eslògans. Perfil tecnologic despolititzat"
+    ]
+  },
+  {
+    "user": "absent_171",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "Estic cansat de la polaritzacio. No m'agrada el soroll mediatic. Persones cuidadores sense temps"
+    ]
+  },
+  {
+    "user": "absent_172",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Tinc desconfiança en la classe politica. Em faria votar un pacte per la vivenda. Treballador d'hostaleria"
+    ]
+  },
+  {
+    "user": "absent_173",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "Voto en blanc per protestar. Només participo si hi ha compromisos verificables. Abstencionista habitual"
+    ]
+  },
+  {
+    "user": "absent_174",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Les promeses no s'acompleixen. Prefereixo abstenció activa. Votant en blanc"
+    ]
+  },
+  {
+    "user": "absent_175",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PSOE"
+      ],
+      3,
+      "No veig propostes clares per al meu sector. No em sento representat. Elector desmobilitzat"
+    ]
+  },
+  {
+    "user": "absent_176",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PP"
+      ],
+      2,
+      "Em preocupa l'atur però no crec en cap proposta. M'agradaria un candidat independent. Jove desencantat"
+    ]
+  },
+  {
+    "user": "absent_177",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "No m'interessa la politica partidista. Si veiés honestedat votaria. Classe treballadora fatigada"
+    ]
+  },
+  {
+    "user": "absent_178",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Crec que falta transparencia. Potser votaria si hi hagués llistes obertes. Autonom saturat de burocracia"
+    ]
+  },
+  {
+    "user": "absent_179",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "Prefereixo participar en moviments locals, no votar. Vull primaries reals i menys aparell. Treballador temporal"
+    ]
+  },
+  {
+    "user": "absent_180",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Cap partit m'acaba de convèncer. Busco propostes concretes, no eslògans. Perfil tecnologic despolititzat"
+    ]
+  },
+  {
+    "user": "absent_181",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PSOE"
+      ],
+      3,
+      "Estic cansat de la polaritzacio. No m'agrada el soroll mediatic. Persones cuidadores sense temps"
+    ]
+  },
+  {
+    "user": "absent_182",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PP"
+      ],
+      2,
+      "Tinc desconfiança en la classe politica. Em faria votar un pacte per la vivenda. Treballador d'hostaleria"
+    ]
+  },
+  {
+    "user": "absent_183",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "Voto en blanc per protestar. Només participo si hi ha compromisos verificables. Abstencionista habitual"
+    ]
+  },
+  {
+    "user": "absent_184",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Les promeses no s'acompleixen. Prefereixo abstenció activa. Votant en blanc"
+    ]
+  },
+  {
+    "user": "absent_185",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "No veig propostes clares per al meu sector. No em sento representat. Elector desmobilitzat"
+    ]
+  },
+  {
+    "user": "absent_186",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Em preocupa l'atur però no crec en cap proposta. M'agradaria un candidat independent. Jove desencantat"
+    ]
+  },
+  {
+    "user": "absent_187",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PSOE"
+      ],
+      3,
+      "No m'interessa la politica partidista. Si veiés honestedat votaria. Classe treballadora fatigada"
+    ]
+  },
+  {
+    "user": "absent_188",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PP"
+      ],
+      2,
+      "Crec que falta transparencia. Potser votaria si hi hagués llistes obertes. Autonom saturat de burocracia"
+    ]
+  },
+  {
+    "user": "absent_189",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "Prefereixo participar en moviments locals, no votar. Vull primaries reals i menys aparell. Treballador temporal"
+    ]
+  },
+  {
+    "user": "absent_190",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Cap partit m'acaba de convèncer. Busco propostes concretes, no eslògans. Perfil tecnologic despolititzat"
+    ]
+  },
+  {
+    "user": "absent_191",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "Estic cansat de la polaritzacio. No m'agrada el soroll mediatic. Persones cuidadores sense temps"
+    ]
+  },
+  {
+    "user": "absent_192",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Tinc desconfiança en la classe politica. Em faria votar un pacte per la vivenda. Treballador d'hostaleria"
+    ]
+  },
+  {
+    "user": "absent_193",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PSOE"
+      ],
+      3,
+      "Voto en blanc per protestar. Només participo si hi ha compromisos verificables. Abstencionista habitual"
+    ]
+  },
+  {
+    "user": "absent_194",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PP"
+      ],
+      2,
+      "Les promeses no s'acompleixen. Prefereixo abstenció activa. Votant en blanc"
+    ]
+  },
+  {
+    "user": "absent_195",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "No veig propostes clares per al meu sector. No em sento representat. Elector desmobilitzat"
+    ]
+  },
+  {
+    "user": "absent_196",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Em preocupa l'atur però no crec en cap proposta. M'agradaria un candidat independent. Jove desencantat"
+    ]
+  },
+  {
+    "user": "absent_197",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      3,
+      "No m'interessa la politica partidista. Si veiés honestedat votaria. Classe treballadora fatigada"
+    ]
+  },
+  {
+    "user": "absent_198",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [],
+      2,
+      "Crec que falta transparencia. Potser votaria si hi hagués llistes obertes. Autonom saturat de burocracia"
+    ]
+  },
+  {
+    "user": "absent_199",
+    "valoracio": 0,
+    "answers": [
+      "",
+      [
+        "PSOE"
+      ],
+      3,
+      "Prefereixo participar en moviments locals, no votar. Vull primaries reals i menys aparell. Treballador temporal"
+    ]
+  }
+]
